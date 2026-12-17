@@ -28,7 +28,7 @@ Le projet a été développé de manière Agile, avec des Sprints, un Product Ba
 | :--- | :--- | :--- |
 | Gemini | Pour corriger mes vues | Anna |
 | Claude & Gemini | Pour comprendre comment former les modèles et corriger | Ombeline & Mélissa |
-| Claude | Correction des erreurs/aide | Tommy |
+| Claude | Correction des erreurs/aide | Tommy & Kalvin|
 | Claude | Utiliser alwaysdata | Ombeline & Mélissa |
 | Claude | Récupération Mot de passe | Tommy |
 | Gemini | Générer le CSS de chaque page | Anna |
