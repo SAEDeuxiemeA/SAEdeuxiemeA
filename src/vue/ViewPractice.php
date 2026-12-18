@@ -13,7 +13,7 @@
 ?>
 <main>
     <div class="mode-indicator">
-            <span>Training</span>
+            <span>Practice</span>
     </div>
 
     <div class="game-container">
@@ -32,7 +32,7 @@
         <div class="right-section">
             <div class="mode-selector">
                 <a href="index.php?page=home" class="btn-mode <?= ($_GET['page'] ?? '') === 'home' ? 'active' : '' ?>">Daily</a>
-                <a href="index.php?page=training" class="btn-mode <?= ($_GET['page'] ?? 'training') === 'training' ? 'active' : '' ?>">Training</a>
+                <a href="index.php?page=practice" class="btn-mode <?= ($_GET['page'] ?? 'practice') === 'practice' ? 'active' : '' ?>">Practice</a>
             </div>
 
             <div class="bloc-clavier"> <!--création d'un clavier pour le jeu, non fonctionnel-->

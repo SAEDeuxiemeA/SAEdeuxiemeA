@@ -5,7 +5,7 @@ class router
     //toutes les routes possibles qui peuvent être acceder par l'utilisateur
     const ROUTES_AVAIL = [
         'home' => 'ControllerHome',
-        'training' => 'ControllerTraining',
+        'practice' => 'ControllerPractice',
         'createacc' => 'ControllerCreateAcc',
         'legal' => 'ControllerLegal',
         'login' => 'ControllerLogin',

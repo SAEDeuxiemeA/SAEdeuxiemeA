@@ -5,7 +5,7 @@ Ce projet est une application web multijoueur inspirée du jeu **Wordle**, déve
 Le but du jeu est de deviner un mot caché (basé sur un dictionnaire de termes informatiques) avec un nombre d'essais limité.
 
 **Fonctionnalités :**
-* **Modes de jeu :** Mode "Daily" (mot du jour unique) et Mode "Training" (tirage aléatoire infini).
+* **Modes de jeu :** Mode "Daily" (mot du jour unique) et Mode "Practice" (tirage aléatoire infini).
 * **Architecture :** Construit en **PHP** et suit un modèle **MVC**.
 * **Base de données :** Données gérée sous **PostgreSQL**.
 * **Front-end :** Logique de jeu en temps réel gérée en **JavaScript** avec une interface en **CSS**.

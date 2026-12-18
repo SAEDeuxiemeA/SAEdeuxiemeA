@@ -6,12 +6,12 @@ use model\ModelGameDAO;
 use model\ModelWordDAO;
 
 /**
- * Contrôleur de la page training
+ * Contrôleur de la page practice
  */
-class ControllerTraining extends Controller
+class ControllerPractice extends Controller
 {
     /**
-     * Affiche la page training.
+     * Affiche la page practice.
      */
     public function index(): void
     {
@@ -33,7 +33,7 @@ class ControllerTraining extends Controller
             'wordId'     => $wordId
         ];
 
-        $this->render('ViewTraining', $data);
+        $this->render('ViewPractice', $data);
     }
 
     public function saveGame(): void
@@ -62,6 +62,6 @@ class ControllerTraining extends Controller
         } catch (\Throwable $e) {
         }
 
-        $this->render('ViewTraining'); //vue t
+        $this->render('ViewPractice'); //vue t
     }
 }
