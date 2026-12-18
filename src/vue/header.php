@@ -22,11 +22,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($title, ENT_QUOTES, 'UTF-8'); ?></title>
-    <link rel="icon" type="image/x-icon" href="/./public/favicon.ico"> <!--ajout du favicon sur toutes les pages-->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico"> <!--ajout du favicon sur toutes les pages-->
 
-    <link rel="stylesheet" href="/./public/assets/css/global.css"> <!--lien vers le CSS global à toutes les vues-->
+    <link rel="stylesheet" href="/assets/css/global.css"> <!--lien vers le CSS global à toutes les vues-->
     <?php if ($css_page): ?>
-        <link rel="stylesheet" href="assets/css/<?php echo $css_page; ?>.css"> <!--lien vers le CSS spécialement pour cette vue-->
+        <link rel="stylesheet" href="/assets/css/<?php echo $css_page; ?>.css"> <!--lien vers le CSS spécialement pour cette vue-->
     <?php endif; ?>
 </head> 
 <body> 
