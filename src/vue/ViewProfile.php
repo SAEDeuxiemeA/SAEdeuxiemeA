@@ -1,7 +1,9 @@
 <?php
+    /** @var \model\ModelAccount $account */
     require_once 'header.php';
     start_page('Profile', 'profile');
 ?>
+
 <main class="profile">
     <section class="profile-avatar">
        <p>Avatar</p> 
