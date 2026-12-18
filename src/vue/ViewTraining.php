@@ -73,7 +73,7 @@
     const secretWord = "<?= $secretWord ?>";
     const wordId = <?= $wordId ?>;
 </script>
-<script src="application/javaScript/game.js"></script>
+<script src="/assets/javaScript/game.js"></script>
 
 <?php
     end_page();
