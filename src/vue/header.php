@@ -11,7 +11,7 @@
      *
      * @param string      $title    Titre de la page (balise `<title>`).
      * @param string|null $css_page Nom (sans extension) du fichier CSS propre à la page,
-     *                              situé dans `application/CSS/`. Null pour n'utiliser que `global.css`.
+     *                              situé dans `assets/css/`. Null pour n'utiliser que `global.css`.
     */
 
     function start_page($title, $css_page = null) : void //cette fonction permet de ne pas réécrire le head et header dans chaque vue. Elle est appelée dans chaque vue.
@@ -22,11 +22,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo htmlspecialchars($title, ENT_QUOTES, 'UTF-8'); ?></title>
-    <link rel="icon" type="image/x-icon" href="../../favicon.ico"> <!--ajout du favicon sur toutes les pages--> 
+    <link rel="icon" type="image/x-icon" href="/./public/favicon.ico"> <!--ajout du favicon sur toutes les pages-->
 
-    <link rel="stylesheet" href="application/CSS/global.css"> <!--lien vers le CSS global à toutes les vues-->
+    <link rel="stylesheet" href="/./public/assets/css/global.css"> <!--lien vers le CSS global à toutes les vues-->
     <?php if ($css_page): ?>
-        <link rel="stylesheet" href="application/CSS/<?php echo $css_page; ?>.css"> <!--lien vers le CSS spécialement pour cette vue-->
+        <link rel="stylesheet" href="assets/css/<?php echo $css_page; ?>.css"> <!--lien vers le CSS spécialement pour cette vue-->
     <?php endif; ?>
 </head> 
 <body> 

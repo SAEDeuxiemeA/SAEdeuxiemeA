@@ -2,7 +2,7 @@
 
 class router
 {
-    //tout les routes possible qui peut être acceder par l'utilisateur
+    //toutes les routes possibles qui peuvent être acceder par l'utilisateur
     const ROUTES_AVAIL = [
         'home' => 'ControllerHome',
         'training' => 'ControllerTraining',
@@ -32,7 +32,7 @@ class router
             $page = self::ROUTES_DEFAULT;
         }
         $controller = self::ROUTES_AVAIL[$page];
-        $file = __DIR__ . '/application/controller/' . $controller . '.php';
+        $file = __DIR__ . '/controller/' . $controller . '.php';
 
         require_once $file;
         $class = 'controller\\' . $controller;

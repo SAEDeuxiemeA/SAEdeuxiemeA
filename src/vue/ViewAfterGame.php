@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>After Game</title>
-    <link rel="stylesheet" href="../CSS/afterGame.css">
+    <link rel="stylesheet" href="/./public/assets/css/afterGame.css">
 </head>
 <body>
 
@@ -16,6 +16,6 @@
       <button id="fermerBtn">Quitter</button>
     </dialog>
 
-    <script src="../javaScript/afterGame.js" defer></script>
+    <script src="/./public/assets/javaScript/afterGame.js" defer></script>
 </body>
 </html>
